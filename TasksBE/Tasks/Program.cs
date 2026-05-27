@@ -21,6 +21,7 @@ builder.Services.AddCors(options =>
         });
 });
 
+builder.Services.AddMemoryCache();
 builder.Services.AddScoped<ITaskRepository, TaskRepository>();
 builder.Services.AddScoped<ITaskBLL, TaskBLL>();
 

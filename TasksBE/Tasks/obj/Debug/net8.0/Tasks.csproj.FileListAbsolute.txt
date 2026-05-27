@@ -61,7 +61,6 @@ D:\אשלג\Tasks\TasksBE\Tasks\obj\Debug\net8.0\staticwebassets.build.json
 D:\אשלג\Tasks\TasksBE\Tasks\obj\Debug\net8.0\staticwebassets.build.json.cache
 D:\אשלג\Tasks\TasksBE\Tasks\obj\Debug\net8.0\staticwebassets.development.json
 D:\אשלג\Tasks\TasksBE\Tasks\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-D:\אשלג\Tasks\TasksBE\Tasks\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 D:\אשלג\Tasks\TasksBE\Tasks\obj\Debug\net8.0\Tasks.csproj.Up2Date
 D:\אשלג\Tasks\TasksBE\Tasks\obj\Debug\net8.0\Tasks.dll
 D:\אשלג\Tasks\TasksBE\Tasks\obj\Debug\net8.0\refint\Tasks.dll
@@ -70,3 +69,5 @@ D:\אשלג\Tasks\TasksBE\Tasks\obj\Debug\net8.0\Tasks.genruntimeconfig.cache
 D:\אשלג\Tasks\TasksBE\Tasks\obj\Debug\net8.0\ref\Tasks.dll
 D:\אשלג\Tasks\TasksBE\Tasks\bin\Debug\net8.0\Bogus.dll
 D:\אשלג\Tasks\TasksBE\Tasks\bin\Debug\net8.0\tasks.json
+D:\אשלג\Tasks\TasksBE\Tasks\obj\Debug\net8.0\Tasks.sourcelink.json
+D:\אשלג\Tasks\TasksBE\Tasks\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

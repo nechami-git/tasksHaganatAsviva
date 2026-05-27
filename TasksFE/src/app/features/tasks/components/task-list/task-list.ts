@@ -68,7 +68,7 @@ export class TaskListComponent implements OnInit {
       this.currentPage = page;
       this.totalPages = Math.ceil(this.totalTasksCount / this.pageSize);
 
-      this.backendTime = response.serverTime ? response.serverTime.toString() : 'N/A';
+      this.backendTime = response.serverTime?.toString() ?? 'N/A';
 
       this.isLoading = false;
       this.measureRenderTime();

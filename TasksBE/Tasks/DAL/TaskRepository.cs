@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.IO;
 using System.Text.Json;
+using Microsoft.Extensions.Caching.Memory;
 using Tasks.DAL.Interface;
 using Bogus;
 
@@ -10,26 +11,35 @@ namespace Tasks.DAL
     public class TaskRepository : ITaskRepository
     {
         private readonly string _filePath = "tasks.json";
+        private const string CacheKey = "all_tasks";
+        private readonly IMemoryCache _cache;
+
+        public TaskRepository(IMemoryCache cache)
+        {
+            _cache = cache;
+        }
 
         public List<TaskEntity> GetAllTasksFromDB()
         {
+            if (_cache.TryGetValue(CacheKey, out List<TaskEntity>? cached))
+                return cached!;
+
+            List<TaskEntity> tasks;
+
             if (!File.Exists(_filePath))
             {
-                var initialTasks = Generate5000Tasks();
-
+                tasks = Generate5000Tasks();
                 var options = new JsonSerializerOptions { WriteIndented = true };
-                string jsonString = JsonSerializer.Serialize(initialTasks, options);
-
-                File.WriteAllText(_filePath, jsonString);
-
-                return initialTasks;
+                File.WriteAllText(_filePath, JsonSerializer.Serialize(tasks, options));
+            }
+            else
+            {
+                tasks = JsonSerializer.Deserialize<List<TaskEntity>>(File.ReadAllText(_filePath))
+                        ?? new List<TaskEntity>();
             }
 
-            string existingJsonString = File.ReadAllText(_filePath);
-
-            var tasksFromFile = JsonSerializer.Deserialize<List<TaskEntity>>(existingJsonString);
-
-            return tasksFromFile ?? new List<TaskEntity>();
+            _cache.Set(CacheKey, tasks);
+            return tasks;
         }
 
 
