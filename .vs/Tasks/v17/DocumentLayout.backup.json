@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|d:\\\u05D0\u05E9\u05DC\u05D2\\tasks\\tasks\\dal\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|solutionrelative:tasks\\dal\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|d:\\\u05D0\u05E9\u05DC\u05D2\\tasks\\tasks\\dal\\interface\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|solutionrelative:tasks\\dal\\interface\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|d:\\\u05D0\u05E9\u05DC\u05D2\\tasks\\tasks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|solutionrelative:tasks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|d:\\\u05D0\u05E9\u05DC\u05D2\\tasks\\tasks\\middleware\\errorloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|solutionrelative:tasks\\middleware\\errorloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|d:\\\u05D0\u05E9\u05DC\u05D2\\tasks\\tasks\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|solutionrelative:tasks\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|d:\\\u05D0\u05E9\u05DC\u05D2\\tasks\\tasks\\bll\\taskbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|solutionrelative:tasks\\bll\\taskbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|d:\\\u05D0\u05E9\u05DC\u05D2\\tasks\\tasks\\tasks.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|solutionrelative:tasks\\tasks.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|d:\\\u05D0\u05E9\u05DC\u05D2\\tasks\\tasks\\bll\\interface\\itaskbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|solutionrelative:tasks\\bll\\interface\\itaskbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|d:\\\u05D0\u05E9\u05DC\u05D2\\tasks\\tasks\\dto\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|solutionrelative:tasks\\dto\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|d:\\\u05D0\u05E9\u05DC\u05D2\\tasks\\tasks\\dal\\taskentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D75232-4A60-4A4E-9B97-D60AEB630911}|Tasks\\Tasks.csproj|solutionrelative:tasks\\dal\\taskentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ErrorLoggingMiddleware.cs",
+              "DocumentMoniker": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\Middleware\\ErrorLoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "Tasks\\Middleware\\ErrorLoggingMiddleware.cs",
+              "ToolTip": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\Middleware\\ErrorLoggingMiddleware.cs",
+              "RelativeToolTip": "Tasks\\Middleware\\ErrorLoggingMiddleware.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T09:18:49.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\Program.cs",
+              "RelativeDocumentMoniker": "Tasks\\Program.cs",
+              "ToolTip": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\Program.cs",
+              "RelativeToolTip": "Tasks\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T09:09:36.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Tasks.http",
+              "DocumentMoniker": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\Tasks.http",
+              "RelativeDocumentMoniker": "Tasks\\Tasks.http",
+              "ToolTip": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\Tasks.http",
+              "RelativeToolTip": "Tasks\\Tasks.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-27T09:09:35.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "Tasks\\Controllers\\TasksController.cs",
+              "ToolTip": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "Tasks\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T09:07:49.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskBLL.cs",
+              "DocumentMoniker": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\BLL\\TaskBLL.cs",
+              "RelativeDocumentMoniker": "Tasks\\BLL\\TaskBLL.cs",
+              "ToolTip": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\BLL\\TaskBLL.cs",
+              "RelativeToolTip": "Tasks\\BLL\\TaskBLL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T09:00:51.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ITaskBLL.cs",
+              "DocumentMoniker": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\BLL\\Interface\\ITaskBLL.cs",
+              "RelativeDocumentMoniker": "Tasks\\BLL\\Interface\\ITaskBLL.cs",
+              "ToolTip": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\BLL\\Interface\\ITaskBLL.cs",
+              "RelativeToolTip": "Tasks\\BLL\\Interface\\ITaskBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T09:00:20.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TaskEntity.cs",
+              "DocumentMoniker": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\DAL\\TaskEntity.cs",
+              "RelativeDocumentMoniker": "Tasks\\DAL\\TaskEntity.cs",
+              "ToolTip": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\DAL\\TaskEntity.cs",
+              "RelativeToolTip": "Tasks\\DAL\\TaskEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T08:57:09.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\DAL\\Interface\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "Tasks\\DAL\\Interface\\ITaskRepository.cs",
+              "ToolTip": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\DAL\\Interface\\ITaskRepository.cs",
+              "RelativeToolTip": "Tasks\\DAL\\Interface\\ITaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T08:52:11.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\DAL\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "Tasks\\DAL\\TaskRepository.cs",
+              "ToolTip": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\DAL\\TaskRepository.cs",
+              "RelativeToolTip": "Tasks\\DAL\\TaskRepository.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T08:49:31.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaskDTO.cs",
+              "DocumentMoniker": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\DTO\\TaskDTO.cs",
+              "RelativeDocumentMoniker": "Tasks\\DTO\\TaskDTO.cs",
+              "ToolTip": "D:\\\u05D0\u05E9\u05DC\u05D2\\Tasks\\Tasks\\DTO\\TaskDTO.cs",
+              "RelativeToolTip": "Tasks\\DTO\\TaskDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T08:44:30.19Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

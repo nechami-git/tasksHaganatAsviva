@@ -1,0 +1,151 @@
+.dashboard-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.main-header {
+  background: linear-gradient(135deg, #1f4068, #162447);
+  color: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+.main-header h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.mode-selector-container {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.mode-btn {
+  flex: 1;
+  padding: 14px 20px;
+  border: 2px solid #e1e8ed;
+  background-color: #ffffff;
+  color: #162447;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mode-btn:hover {
+  background-color: #f5f8fa;
+}
+
+.mode-btn.active {
+  background-color: #162447;
+  color: #ffffff;
+  border-color: #162447;
+  box-shadow: 0 4px 10px rgba(22, 36, 71, 0.2);
+}
+
+.performance-card {
+  background: #ffffff;
+  border-right: 6px solid #e43f5a;
+  border-radius: 8px;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+.performance-card.lazy-mode {
+  border-right-color: #2ec4b6;
+}
+
+.perf-badge {
+  background-color: #e43f5a;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.performance-card.lazy-mode .perf-badge {
+  background-color: #2ec4b6;
+}
+
+.table-container {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  max-height: 480px;
+  overflow-y: auto;
+  position: relative;
+  border: 1px solid #e1e8ed;
+}
+
+.viewport {
+  height: 480px;
+  width: 100%;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+}
+
+.custom-table tr {
+  height: 55px;
+}
+
+.custom-table th {
+  background-color: #f7f9fa;
+  color: #657786;
+  font-weight: 600;
+  padding: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 2px solid #e1e8ed;
+}
+
+.custom-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e1e8ed;
+  color: #14171a;
+}
+
+.custom-table tr:hover {
+  background-color: #f5f8fa;
+}
+
+.bold-id {
+  font-weight: 600;
+  color: #657786;
+}
+
+.status-badge, .priority-badge {
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-pending { background-color: #fef5d1; color: #8c6d03; }
+.status-inprogress { background-color: #d2e4fc; color: #0c438a; }
+
+.priority-high { background-color: #fcd8d8; color: #9c1c1c; }
+.priority-medium { background-color: #e6e6e6; color: #4a4a4a; }
+.priority-low { background-color: #dbf3e5; color: #1c7c44; }
+
+.spinner-overlay {
+  padding: 40px;
+  text-align: center;
+  color: #657786;
+}

@@ -1,0 +1,134 @@
+<div class="container mt-5 text-end pb-5 mb-5" dir="rtl">
+
+    <div class="bg-primary text-white p-4 rounded shadow-sm mb-4">
+        <h1 class="fw-bold mb-0">לוח בקרה למנהל עבודה — ניהול משימות מערכת</h1>
+    </div>
+
+    <div class="d-flex gap-2 justify-content-start mb-4">
+        <button (click)="toggleDisplayMode('lazy')" [class.btn-primary]="displayMode === 'lazy'"
+            [class.btn-outline-primary]="displayMode !== 'lazy'" class="btn px-4 fw-bold">
+            טעינה חכמה (Lazy Loading)
+        </button>
+        <button (click)="toggleDisplayMode('all')" [class.btn-primary]="displayMode === 'all'"
+            [class.btn-outline-primary]="displayMode !== 'all'" class="btn px-4 fw-bold">
+            הצג הכל בבת אחת (Show All)
+        </button>
+    </div>
+
+    <div class="card shadow-sm border-0 mb-4 bg-light">
+        <div class="card-body">
+            <h5 class="text-secondary mb-3">
+                מדדי ביצועים ומדידת זמנים במצב
+                <strong class="text-dark">
+                    {{ displayMode === 'all' ? 'Show All (5000 items)' : 'Lazy Loading' }}
+                </strong>:
+            </h5>
+
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="p-3 bg-white rounded border border-success-subtle text-center">
+                        <span class="text-muted d-block small mb-1">⏱️ זמן עיבוד ושליפה בשרת (Backend)</span>
+                        <span class="badge bg-success fs-6">{{ backendTime }} מילישניות</span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3 bg-white rounded border border-info-subtle text-center">
+                        <span class="text-muted d-block small mb-1">🌐 זמן רשת וקבלת נתונים (API)</span>
+                        <span class="badge bg-info text-dark fs-6">{{ apiFetchTime }} מילישניות</span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3 bg-white rounded border border-warning-subtle text-center">
+                        <span class="text-muted d-block small mb-1">🖥️ זמן רנדור ויזואלי בדפדפן (Render)</span>
+                        <span class="badge bg-warning text-dark fs-6">{{ renderTime }} מילישניות</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="list-group shadow-sm mb-4">
+        @if (isLoading && allTasks.length === 0) {
+        <div class="text-center my-5">
+            <div class="spinner-border text-primary" role="status"></div>
+            <p class="mt-2 text-muted fw-bold">טוען משימות מהשרת, אנא המתן...</p>
+        </div>
+        } @else {
+
+        @if (displayMode === 'lazy') {
+        <div class="bg-white border rounded">
+            @for (task of pagedTasks; track task.taskID) {
+            <div
+                class="list-group-item list-group-item-action d-flex justify-content-between align-items-center text-end">
+                <div>
+                    <h6 class="fw-bold mb-1">{{ task.title }}</h6>
+                    <small class="text-muted">
+                        עדיפות: <span class="badge bg-light text-dark border me-2">{{ task.priority }}</span>
+                        סטטוס:
+                        <span [class.text-success]="task.status === 'Completed' || task.status === 'הושלם'"
+                            [class.text-warning]="task.status !== 'Completed' && task.status !== 'הושלם'">{{ task.status
+                            }}</span>
+                    </small>
+                </div>
+                <span class="badge bg-secondary rounded-pill">#{{ task.taskID }}</span>
+            </div>
+            }
+        </div>
+        }
+
+        @if (displayMode === 'all') {
+        <div class="bg-white border rounded">
+            @for (task of allTasks; track task.taskID) {
+            <div
+                class="list-group-item list-group-item-action d-flex justify-content-between align-items-center text-end">
+                <div>
+                    <h6 class="fw-bold mb-1">{{ task.title }}</h6>
+                    <small class="text-muted">
+                        עדיפות: <span class="badge bg-light text-dark border me-2">{{ task.priority }}</span>
+                        סטטוס:
+                        <span [class.text-success]="task.status === 'Completed' || task.status === 'הושלם'"
+                            [class.text-warning]="task.status !== 'Completed' && task.status !== 'הושלם'">{{ task.status
+                            }}</span>
+                    </small>
+                </div>
+                <span class="badge bg-secondary rounded-pill">#{{ task.taskID }}</span>
+            </div>
+            }
+        </div>
+        }
+        }
+    </div>
+
+  <div class="fixed-bottom bg-white border-top border-4 border-primary shadow-lg p-2" 
+     style="z-index: 1030; min-height: 80px; display: flex; align-items: center;">
+    
+    <div class="container d-flex align-items-center justify-content-between" dir="rtl">
+
+        <div class="d-flex align-items-center gap-3">
+            <span class="fs-5 fw-bold text-dark">סה"כ משימות:</span>
+            <span class="badge bg-danger fs-5 px-4 py-2 rounded-pill">{{ totalTasksCount }}</span>
+        </div>
+
+        <div class="d-flex align-items-center justify-content-end" style="width: 350px;">
+            @if (displayMode === 'lazy' && totalTasksCount > 0) {
+                <div class="d-flex align-items-center gap-3" dir="ltr">
+                    <button (click)="goToPage(currentPage - 1)" [disabled]="currentPage === 1 || isLoading"
+                            class="btn btn-outline-primary fw-bold px-3">
+                        &laquo; הקודם
+                    </button>
+                    
+                    <span class="fw-bold fs-6">עמוד {{ currentPage }} / {{ totalPages }}</span>
+                    
+                    <button (click)="goToPage(currentPage + 1)" [disabled]="currentPage === totalPages || isLoading"
+                            class="btn btn-outline-primary fw-bold px-3">
+                        הבא &raquo;
+                    </button>
+                </div>
+            }
+        </div>
+
+    </div>
+</div>
+
+
+</div>
